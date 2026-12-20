@@ -94,5 +94,7 @@ These values are hardcoded for an educational demonstration only. Do not use thi
 Programming Fundamentals group project. The original presentation describes ATM hardware/software requirements, objectives, operation flow, and a C++ console implementation.
 
 ## Contributors
-
-Add the names and contributions of all group members here, with their agreement.
+Ahsan Mehmood
+Kashaf Sohail
+Areesha Javed 
+Alishba Khalid
